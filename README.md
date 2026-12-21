@@ -1,4 +1,4 @@
-# EduNova School v1.0.0
+# EduNova School v1.0.1
 
 La suite logicielle **100 % hors-ligne** dédiée aux **Crèches, Jardins d'enfants, Écoles privées, Collèges, Lycées et Centres de formation** en Tunisie.
 
